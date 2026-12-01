@@ -1,6 +1,6 @@
 # What did the Coach change?
 
-A good Coach decision doesn't guarantee a good tutor reply, or that anyone learns. The latest test covered only decisions and replies.
+A good Coach decision doesn't guarantee a good tutor reply, or that anyone learns. The [latest blind test](../README.md#latest-blind-test) covered only decisions and replies. The runnable v5 benchmark suite and the published v4.5 study are separate evaluations of tutor behavior. [AI Tutor Bench](https://github.com/dweigend/ai-tutor-bench#repository-contents)
 
 ## When the learner needed help
 

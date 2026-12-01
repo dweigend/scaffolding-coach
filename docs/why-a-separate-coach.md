@@ -17,3 +17,9 @@ Among the AI tutors here, [DICE](https://arxiv.org/html/2610.04825v1) is closest
 Other projects train the tutor itself. In a blinded study, learners rated [TACT](https://arxiv.org/html/2608.03952v1), an English tutor, above its base model. The ratings didn't measure what they could later do alone. [Scarlatos and colleagues](https://arxiv.org/html/2503.06424v1) trained a tutor on better- and worse-scoring replies. Scores combined a teaching rubric with how likely a simulated student was to answer correctly next. They didn't measure learning with real students.
 
 I keep the tutor fixed to compare the same large model with and without the Coach's instructions. I'd like one Coach to work with several tutors, but haven't tested that or measured the total cost.
+
+## From help to independent work
+
+Scaffolding leaves the next thinking step to the learner and fades as they can do more on their own. The aim is transfer. Learners can compare cases, work out what principle they share and apply it to a problem they haven't seen before. To find out whether the Coach helps with transfer, I'd need to test whether real learners can solve new problems later without help. The simulated dialogues measure Coach decisions and tutor replies. [Schwartz and colleagues’ study on comparing cases](https://ece.northeastern.edu/edsnu/mcgruer/USC/PracticingVersusInventing2011-edu-103-4-759.pdf)
+
+So far, I've trained the Coach to suggest moves for structured problems, like prompting the tutor to ask the learner to check a step. How to support open-ended creative work is still an open question. I'd give learners time to sketch their own ideas before the AI weighs in, then help them explore several possibilities before settling on one.

@@ -100,6 +100,8 @@ I compared five conditions using the same cases, tutor prompt and model setting.
 - **Run 5** is the reference. I tested its Coach again on new cases.
 - **Three exploratory variants** each change the Run 5 recipe. Each adapter was trained separately from the same base model.
 
+The optional Coach in the tutor runtime uses the earlier Run 3 E2 adapter. [AI Tutor Core](https://github.com/dweigend/ai-tutor-core#six-isolated-modules--contracts)
+
 All test cases were synthetic and kept out of training. AI models wrote and reviewed them.
 
 - **24 single cases:** In 12 the learner needs help, and in 12 they can keep working on their own. Coach decisions and tutor replies were scored separately.
